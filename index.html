@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Forge Drop — Support & Player Feedback</title>
+  <style>
+    :root {
+      --bg: #0f111d;
+      --card: #171a2b;
+      --border: #2c3352;
+      --gold: #ffad33;
+      --cyan: #66d9e8;
+      --text: #eef1fa;
+      --muted: #98a2c2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      background: radial-gradient(circle at top, #1b223d 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+    .hero { text-align: center; margin-bottom: 36px; }
+    .badge {
+      display: inline-block; padding: 4px 12px; border-radius: 999px;
+      background: rgba(255,173,51,.15); border: 1px solid rgba(255,173,51,.5);
+      color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: .06em;
+    }
+    h1 {
+      margin: 14px 0 8px; font-size: 40px; font-weight: 900; letter-spacing: .04em;
+      background: linear-gradient(180deg, #ffe680, #ff8c24);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .sub { color: var(--muted); font-size: 16px; margin: 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+      padding: 24px; margin-bottom: 20px;
+    }
+    h2 { margin: 0 0 12px; font-size: 19px; color: #fff; }
+    p, li { color: #d5dcf0; font-size: 14.5px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 20px; border-radius: 12px; text-decoration: none;
+      font-weight: 800; font-size: 14px; cursor: pointer; border: none;
+    }
+    .btn-primary { background: linear-gradient(135deg, #ffd147, #ff8c24); color: #12121a; }
+    .btn-secondary { background: rgba(102,217,232,.14); color: var(--cyan); border: 1px solid rgba(102,217,232,.45); }
+    .faq dt { font-weight: 800; color: #fff; margin-top: 14px; }
+    .faq dd { margin: 4px 0 0; color: #c7d0e8; font-size: 14px; }
+    footer { text-align: center; margin-top: 32px; color: var(--muted); font-size: 13px; }
+    a { color: var(--cyan); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <span class="badge">OFFLINE INDIE ROGUELIKE · ZERO ADS</span>
+      <h1>FORGE DROP</h1>
+      <p class="sub">Forge Steel. Slay the Abyss. · Support &amp; Feedback</p>
+    </header>
+
+    <section class="card">
+      <h2>Contact &amp; Player Feedback / 联系作者与建议反馈</h2>
+      <p>
+        Have a relic idea, balance suggestion, or spotted a bug? Every message goes directly to the solo developer.
+        <br />
+        有任何遗物创意、数值平衡建议或 Bug 反馈，欢迎随时发邮件直达开发者本人：
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:moshu0234@gmail.com?subject=%5BForge%20Drop%20v1.0%5D%20Player%20Feedback">
+          Send Feedback Email (moshu0234@gmail.com)
+        </a>
+        <button class="btn btn-secondary" onclick="navigator.clipboard.writeText('moshu0234@gmail.com');this.textContent='Copied! 已复制邮箱';">
+          Copy Email / 复制邮箱
+        </button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions / 常见问题</h2>
+      <dl class="faq">
+        <dt>How do I restore my Full Dungeon Unlock on a new iPhone or iPad?</dt>
+        <dd>Open <strong>Settings → Restore Purchases</strong> inside Forge Drop while signed into the same Apple Account. Your one-time purchase unlocks immediately at no extra charge.</dd>
+
+        <dt>Does Forge Drop require an internet connection or contain ads?</dt>
+        <dd>No. Forge Drop runs 100% offline with zero third-party ads and zero tracking SDKs.</dd>
+
+        <dt>How do I unlock Nightmare Tiers (Ascension 1–5) &amp; Endless Mode?</dt>
+        <dd>Defeat the Wave 10 Abyssal Frost Dragon in Dungeon Mode! On the Victory screen you can seamlessly continue into Endless Mode (Wave 11+) while keeping your build, and the next Nightmare tier unlocks permanently on the Home screen.</dd>
+
+        <dt>更换手机后如何恢复已买断的完整版？</dt>
+        <dd>使用同一个 Apple 账号登录设备，打开游戏右上角 <strong>设置 → 恢复购买</strong> 即可免费恢复。</dd>
+      </dl>
+    </section>
+
+    <footer>
+      <a href="./privacy.html">Privacy Policy / 隐私政策</a> · © 2026 Forge Drop Indie Studio
+    </footer>
+  </div>
+</body>
+</html>
